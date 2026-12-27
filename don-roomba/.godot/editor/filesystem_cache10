@@ -1,0 +1,8 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1798375532
+don roomba spritesheet.png::CompressedTexture2D::713520433127248277::1798373279::1798373280::1::::<><><>0<>0<>854e6c60496b655ed5ccfee0d178849c<>res://.godot/imported/don roomba spritesheet.png-a9af51a8a1adb4d852f7cd89bb059e5b.ctex::
+don roomba.tscn::PackedScene::6094290594719134217::1798375437::0::1::::<><><>0<>0<><>::uid://dk2dcaw4174bq::::res://node_2d.gd<>uid://cpbpvidgx7klp::::res://snippet-DELIRIUM.ogg<>uid://kfvtvlxmcfar::::res://don roomba spritesheet.png
+export_presets.cfg::TextFile::-1::1798375445::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::3256974182414699150::1798373189::1798373196::1::::<><><>0<>0<>eccf6bc09f48496fe0f3288ab88c5b5f<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+node_2d.gd::GDScript::7917074444724710630::1798375437::0::1::::<>Node2D<><>0<>0<><>::
+snippet-DELIRIUM.ogg::AudioStreamOggVorbis::5828687081400079773::1798373284::1798374480::1::::<><><>0<>0<>d069cca625722406254941ef2ab91c0b<>res://.godot/imported/snippet-DELIRIUM.ogg-f7d575f16f58008ce7fee2a5364a2007.oggvorbisstr::

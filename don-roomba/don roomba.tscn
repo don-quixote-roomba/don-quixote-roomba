@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cs3ectrvmhown"]
+
+[ext_resource type="Script" uid="uid://dk2dcaw4174bq" path="res://node_2d.gd" id="1_ewyli"]
+[ext_resource type="AudioStream" uid="uid://cpbpvidgx7klp" path="res://snippet-DELIRIUM.ogg" id="2_vnv2w"]
+[ext_resource type="Texture2D" uid="uid://kfvtvlxmcfar" path="res://don roomba spritesheet.png" id="3_y0g44"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqte7"]
+atlas = ExtResource("3_y0g44")
+region = Rect2(0, 0, 584, 654)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddv68"]
+atlas = ExtResource("3_y0g44")
+region = Rect2(584, 0, 584, 654)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ansoa"]
+atlas = ExtResource("3_y0g44")
+region = Rect2(1168, 0, 584, 654)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rsy82"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rqte7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddv68")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ansoa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1055735977]
+script = ExtResource("1_ewyli")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1917993705]
+stream = ExtResource("2_vnv2w")
+volume_db = -10.0
+autoplay = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1095511208]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_rsy82")
+autoplay = "default"
+frame_progress = 0.33729503
